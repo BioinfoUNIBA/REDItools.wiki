@@ -5,10 +5,6 @@
 <html xmlns="http://www.w3.org/1999/xhtml">
   <head>
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
-    
-    <title>REDItools: python scripts for RNA editing detection by RNA-Seq data &mdash; reditools 1.0.4 documentation</title>
-    
-    
   </head>
   <body>
     <div class="related">
