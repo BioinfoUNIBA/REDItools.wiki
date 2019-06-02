@@ -7,28 +7,8 @@
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
   </head>
   <body>
-    <div class="related">
-      <h3>Navigation</h3>
-      <ul>
-        <li class="right" style="margin-right: 10px">
-          <a href="genindex.html" title="General Index"
-             accesskey="I">index</a></li>
-        <li><a href="#">reditools 1.0.4 documentation</a> &raquo;</li> 
-      </ul>
-    </div>  
 
-    <div class="document">
-      <div class="documentwrapper">
-        <div class="bodywrapper">
-          <div class="body">
-            
-  <div class="toctree-wrapper compound">
-<ul class="simple">
-</ul>
-</div>
-<div class="section" id="reditools-python-scripts-for-rna-editing-detection-by-rna-seq-data">
 <h1>REDItools: python scripts for RNA editing detection by RNA-Seq data<a class="headerlink" href="#reditools-python-scripts-for-rna-editing-detection-by-rna-seq-data" title="Permalink to this headline">¶</a></h1>
-</div>
 <div class="section" id="introduction">
 <h1>Introduction<a class="headerlink" href="#introduction" title="Permalink to this headline">¶</a></h1>
 <p>REDItools are python scripts developed with the aim to study RNA editing at genomic scale
